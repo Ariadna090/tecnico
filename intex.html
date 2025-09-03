@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Presentación Egresado</title>
+  
+  <!-- Materialize CSS -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/css/materialize.min.css">
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Montserrat:wght@700&display=swap" rel="stylesheet">
+
+  <!-- Iconos de Materialize -->
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+
+  <style>
+    body {
+      font-family: 'Lato', sans-serif;
+    }
+    .logo-style {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 700;
+    }
+    .caja {
+      background-color: #add8e6; /* Azul clarito */
+      max-width: 1200px;
+      margin: 100px auto;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    }
+  </style>
+</head>
+<body bgcolor="BLACK">
+
+  <!-- Navbar -->
+  <nav>
+    <div class="nav-wrapper  blue lighten-1">
+      <a href="#" class="brand-logo logo-style">Tecnico En Programacion</a>
+      <!-- Botón hamburguesa -->
+      <a href="#" data-target="mobile-demo" class="sidenav-trigger right">
+        <i class="material-icons">menu</i>
+      </a>
+      <ul id="nav-mobile" class="right hide-on-med-and-down">
+        <li><a href="#!">Más programadores</a></li>
+        <li><a href="#!">Ayuda</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Menú lateral para móviles -->
+  <ul class="sidenav" id="mobile-demo">
+    <li><a href="#!">Más programadores</a></li>
+    <li><a href="#!">Ayuda</a></li>
+  </ul>
+
+
+ <div class="parallax-container">
+      <div class="parallax"><img src="img02.jpeg"></div>
+    </div>
+
+
+
+  <!-- Caja principal -->
+  <div class="caja">
+    <div class="row">
+      
+      <!-- Tarjeta con datos -->
+      <div class="col s12 m6">
+        <div class="card-panel grey lighten-5 z-depth-1 center">
+          <div class="row valign-wrapper">
+            <div class="col s3">
+              <img src="img03.jpg" alt="Foto" class="circle responsive-img">
+            </div>
+            <div class="col s9">
+              <span class="black-text">
+                <b>Nombre:</b> Itzel Ariadna Ortiz Gutierrez <br>
+                <b>Edad:</b> 17 <br>
+                <b>Correo:</b> ortizgutierrezitzelariadna@gmail.com <br>
+                <b>Teléfono:</b> 7294986032
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Select de Materialize -->
+      
+     
+        
+
+     <table border="4px" class="teal accent-2">
+  <thead class="indigo darken-4 white-text">
+    <tr class="pink lighten-4">
+      <th>Trabajo</th>
+      <th>Lenguaje</th>
+      <th>Descripción</th>
+    
+    </tr>
+  </thead>
+
+  <tbody>
+    <tr>
+      <td>Base de datos</td>
+      <td>PHP y SQL</td>
+      <td>Creación y gestión de bases de datos, con conexión segura y consultas optimizadas.</td>
+      
+    </tr>
+    <tr>
+      <td>Diseño de interfaz</td>
+      <td>HTML y JavaScript</td>
+      <td>Diseño  moderno, uso de frameworks CSS y componentes dinámicos.</td>
+     
+    </tr>
+    <tr>
+      <td>Formularios</td>
+      <td>JavaScript</td>
+      <td>Creación de formularios </td>
+     
+    </tr>
+   
+  </tbody>
+</table>
+
+    </div>
+  </div>
+
+ <div class="parallax-container">
+      <div class="parallax"><img src="img02.jpeg"></div>
+    </div>
+
+
+
+  <!-- Footer -->
+  <footer class="page-footer blue lighten-1">
+    <div class="container">
+      <div class="row">
+        <div class="col l6 s12">
+          <h5 class="white-text">Sobre mí</h5>
+          <p class="grey-text text-lighten-4">Soy estudiante egresada de la carrera de Programación en CECyTEM.</p>
+        </div>
+        <div class="col l4 offset-l2 s12">
+          <h5 class="white-text">Donde puedes contactarmes</h5>
+          <ul>
+            <li><a class="grey-text text-lighten-3" href="#!">@its._.ariiort</a></li>
+            <li><a class="grey-text text-lighten-3" href="#!">itzz ort</a></li>
+       
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="footer-copyright">
+      <div class="container">
+        © 2025 Presentación Egresado
+        <a class="grey-text text-lighten-4 right" href="#!">Más enlaces</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Materialize JS -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/js/materialize.min.js"></script>
+  <script>
+    // Inicializar select
+    document.addEventListener('DOMContentLoaded', function() {
+      var elems = document.querySelectorAll('select');
+      M.FormSelect.init(elems);
+
+      // Inicializar sidenav
+      var sideElems = document.querySelectorAll('.sidenav');
+      M.Sidenav.init(sideElems);
+    });
+    document.addEventListener('DOMContentLoaded', function() {
+    var elems = document.querySelectorAll('.parallax');
+    var instances = M.Parallax.init(elems);
+  });
+  </script>
+
+</body>
+</html>
